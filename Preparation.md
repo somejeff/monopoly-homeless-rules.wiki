@@ -1,5 +1,3 @@
-# Preparation
-
 ~Each player is given $1500~ 
 
 *Option 1: Start with nothing.* 
